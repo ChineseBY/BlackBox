@@ -1,0 +1,6 @@
+{
+  "name": "BlackBox",
+  "description": "面向闲置 ColorOS 13 平板的低功耗双轨后台监控、20GB 循环存储与内置轻量级远程查看终端。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

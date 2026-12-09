@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">BlackBox</string>
+
+    <!-- Navigation -->
+    <string name="nav_console">监控台</string>
+    <string name="nav_timeline">时间轴</string>
+    <string name="nav_settings">配置</string>
+    <string name="nav_server">远程与保活</string>
+
+    <!-- Console -->
+    <string name="console_title">低功耗监控控制台</string>
+    <string name="console_subtitle_idle">双轨后台录制引擎就绪 · 支持息屏值守与 20GB 循环存储</string>
+    <string name="console_start_monitoring">开始后台值守</string>
+    <string name="console_stop_monitoring">停止值守</string>
+    <string name="console_force_rollover">立即落盘切片</string>
+    <string name="console_black_standby">纯黑极暗待机</string>
+    <string name="console_black_standby_hint">长按屏幕任意位置 1.2 秒退出纯黑待机模式</string>
+    <string name="console_preview_toggle_on">本地预览：省电关闭</string>
+    <string name="console_preview_toggle_off">本地预览：已开启</string>
+    <string name="console_permissions_banner">需要相机、麦克风与通知权限以支持后台持续录制</string>
+    <string name="console_grant_permissions">一键授权</string>
+    <string name="console_video_track">视频轨道</string>
+    <string name="console_audio_track">音频轨道</string>
+    <string name="console_storage_title">存储配额与自动循环</string>
+    <string name="console_telemetry_title">设备健康与功耗遥测</string>
+    <string name="console_keepalive_title">ColorOS 13 后台保活检查</string>
+    <string name="console_open_battery_opt">关闭电池优化</string>
+    <string name="console_open_app_info">打开应用详情</string>
+
+    <!-- Timeline -->
+    <string name="timeline_title">双轨时间轴回放</string>
+    <string name="timeline_empty_title">当日暂无录制片段</string>
+    <string name="timeline_empty_desc">视频轨（青色）与音频轨（琥珀色）按真实录制时间精准对齐展示，未录制时段自动留空。启动值守并在分片落盘后即可在此同步回放。</string>
+    <string name="timeline_today">今天</string>
+    <string name="timeline_no_segment_at_cursor">当前时间点无录制内容（留空）</string>
+
+    <!-- Settings -->
+    <string name="settings_title">录制参数与存储策略</string>
+    <string name="settings_estimator_title">实时容量与留存天数估算</string>
+    <string name="settings_video_section">视频采集与硬件编码（低功耗）</string>
+    <string name="settings_audio_section">独立音频全天采集（超低码率）</string>
+    <string name="settings_schedule_section">自定义录制时段</string>
+    <string name="settings_storage_section">存储上限与循环留存</string>
+    <string name="settings_add_window">添加时段</string>
+
+    <!-- Server -->
+    <string name="server_title">内置轻量服务端与保活</string>
+    <string name="server_subtitle">支持局域网直连及 frp / Cloudflare Tunnel / Tailscale 内网穿透</string>
+    <string name="server_password_save">保存访问密码</string>
+    <string name="server_password_clear">清除密码</string>
+</resources>
